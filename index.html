@@ -11,102 +11,183 @@
     <title>Portfolio</title>
 </head>
 
-<body class="bg-gray-100 flex">
-    <header class="fixed left-0 bottom-0 w-1/4 bg-gray-800 text-white p-4">
-        <div class="flex min-h-screen flex-col justify-center items-center">
-            <aside class="text-white p-4 flex flex-col items-center justify-center">
+
+<body class="min-h-screen bg-gray-100">
+
+    <!-- SIDEBAR -->
+    <header class="w-full bg-gray-800 text-white p-3
+                   lg:fixed lg:inset-y-0 lg:left-0 lg:w-1/4
+                   lg:min-h-screen lg:h-screen lg:overflow-y-auto
+                   lg:p-4 z-50">
+
+        <div class="flex flex-col justify-center items-center
+                    lg:min-h-screen">
+
+            <aside class="text-white p-2 flex flex-col items-center justify-center">
+
                 <div class="image">
-                    <img class="h-50 w-50 rounded-full object-cover" src="src/assets/image copy 2.png" alt="">
+                    <img class="h-24 w-24 sm:h-28 sm:w-28 lg:h-48 lg:w-48
+                                rounded-full object-cover"
+                         src="src/assets/image copy 2.png"
+                         alt="Profile">
                 </div>
 
-                <div class="name">
-                    <h1 class="text-2xl font-bold">Faynara Diouf</h1>
-                    <p class="text-gray-400"> <span class="text-gray-500">Web Developer</span> in Niger</p>
+                <div class="name text-center mt-3">
+                    <h1 class="text-xl sm:text-2xl font-bold">
+                        Faynara Diouf
+                    </h1>
+
+                    <p class="text-gray-400 text-sm sm:text-base">
+                        <span class="text-gray-500">Web Developer</span> in Niger
+                    </p>
                 </div>
 
-                <div class="pages mt-4">
-                    <ul class="space-y-2">
-                        <li><a href="#home" class="text-gray-400 hover:text-white"><i class="ri-home-line"></i>
-                                Home</a></li>
-                        <li><a href="#about" class="text-gray-400 hover:text-white"><i class="ri-user-line"></i>
-                                About</a></li>
-                        <li><a href="#portfolio" class="text-gray-400 hover:text-white"><i
-                                    class="ri-briefcase-line"></i> Work</a></li>
-                        <li><a href="#contact" class="text-gray-400 hover:text-white"><i class="ri-mail-line"></i>
-                                Contact</a></li>
+                <div class="pages mt-4 w-full">
+                    <ul class="flex flex-wrap justify-center gap-x-5 gap-y-3
+                               lg:flex-col lg:items-center lg:gap-3">
+
+                        <li>
+                            <a href="#home" class="text-gray-400 hover:text-white">
+                                <i class="ri-home-line"></i> Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#about" class="text-gray-400 hover:text-white">
+                                <i class="ri-user-line"></i> About
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#portfolio" class="text-gray-400 hover:text-white">
+                                <i class="ri-briefcase-line"></i> Work
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#contact" class="text-gray-400 hover:text-white">
+                                <i class="ri-mail-line"></i> Contact
+                            </a>
+                        </li>
+
                     </ul>
                 </div>
 
-                <div class="social-icons mt-4">
-                    <a href="https://www.linkedin.com/in/faynara-diouf-0b1b3b1b2/" target="_blank"
-                        class="text-gray-400 hover:text-white mx-2"><i class="fab fa-linkedin fa-lg"></i></a>
-                    <a href="https://github.com/faynaradiouf" target="_blank"
-                        class="text-gray-400 hover:text-white mx-2"><i class="fab fa-github fa-lg"></i></a>
-                    <a href="https://twitter.com/faynara_diouf" target="_blank"
-                        class="text-gray-400 hover:text-white mx-2"><i class="fab fa-twitter fa-lg"></i></a>
+                <div class="social-icons mt-4 flex justify-center">
+                    <a href="https://www.linkedin.com/in/faynara-diouf-0b1b3b1b2/"
+                       target="_blank"
+                       class="text-gray-400 hover:text-white mx-2">
+                        <i class="fab fa-linkedin fa-lg"></i>
+                    </a>
+
+                    <a href="https://github.com/faynaradiouf"
+                       target="_blank"
+                       class="text-gray-400 hover:text-white mx-2">
+                        <i class="fab fa-github fa-lg"></i>
+                    </a>
+
+                    <a href="https://twitter.com/faynara_diouf"
+                       target="_blank"
+                       class="text-gray-400 hover:text-white mx-2">
+                        <i class="fab fa-twitter fa-lg"></i>
+                    </a>
                 </div>
+
             </aside>
         </div>
     </header>
 
 
-    <main class="w-3/4 p-8 ml-auto">
-        <section class="flex flex-col justify-center mb-8 bg-gray-100 p-6 rounded-lg h-screen" id="home">
-            <div class="hidden" id="home">
-                <h1 class="text-7xl font-bold mb-4 font-Montserrat">
+    <!-- MAIN CONTENT -->
+    <main class="w-full p-4 sm:p-6 lg:ml-[25%] lg:w-3/4 lg:p-8">
+
+        <!-- HOME -->
+        <section class="flex flex-col justify-center mb-8
+                        bg-gray-100 p-4 sm:p-6 rounded-lg
+                        min-h-[70vh] lg:h-screen"
+                 id="home">
+
+            <div class="hidden">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl xl:text-7xl
+                           font-bold mb-4 font-Montserrat">
                     <span class="block">I'm </span>
                     <span class="text-gray-500">a Developper</span>
                 </h1>
             </div>
 
-
-            <div class="slide" id="home">
-                <h1 class="text-7xl font-bold mb-4 font-Montserrat">
+            <div class="slide">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl xl:text-7xl
+                           font-bold mb-4 font-Montserrat">
                     <span class="block">Hi!</span>
                     <span class="text-gray-500">I'm Faynara Diouf</span>
                 </h1>
-                <button class="downlowadmycv border font-bold py-2 px-4 rounded w-50">
-                    <a href="">
-                        Download my CV
-                    </a>
+
+                <button class="downlowadmycv border font-bold py-2 px-4
+                               rounded w-fit hover:bg-gray-800
+                               hover:text-white transition duration-300">
+                    <a href="">Download my CV</a>
                 </button>
             </div>
+
         </section>
 
 
+        <!-- ABOUT -->
         <section class="mb-8" id="about">
-            <p class="font-semibold text-gray-400 mb-2 uppercase">About Me</p>
-            <h2 class="font-bold text-3xl mt-4 uppercase">Who am I</h2>
-            <p class="text-gray-700 mt-10"> <span class="font-bold">Hi I am Faynara Diouf</span> I specialize in
-                front-end
-                development, creating user-friendly interfaces and
-                engaging web experiences. My skills include HTML, CSS, JavaScript, and various frameworks. Lorem ipsum
-                dolor sit amet consectetur adipisicing elit. Inventore quis soluta vero sequi aspernatur fugiat officiis
-                molestias in magni ratione? Aliquam optio animi, dolor accusantium nesciunt sint laborum unde ipsam!
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dignissimos adipisci aperiam cumque quas natus
-                et obcaecati. Corrupti architecto accusamus possimus laborum omnis reprehenderit itaque nesciunt,
-                ratione nisi fuga officiis error! Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, eaque
-                debitis quasi natus alias eum corporis consectetur quis, ipsam sapiente nemo, possimus earum velit
-                blanditiis a sint voluptate eveniet distinctio.</p>
 
-            <div class="mywork grid grid-cols-3 mt-10 gap-5">
-                <div class="card border-b border-b-blue-700 bg-white p-3 rounded-lg">
+            <p class="font-semibold text-gray-400 mb-2 uppercase">
+                About Me
+            </p>
+
+            <h2 class="font-bold text-2xl sm:text-3xl mt-4 uppercase">
+                Who am I
+            </h2>
+
+            <p class="text-gray-700 mt-6 sm:mt-10 leading-7">
+                <span class="font-bold">Hi I am Faynara Diouf</span>
+                I specialize in front-end development, creating user-friendly
+                interfaces and engaging web experiences. My skills include HTML,
+                CSS, JavaScript, and various frameworks. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Inventore quis soluta vero sequi
+                aspernatur fugiat officiis molestias in magni ratione? Aliquam
+                optio animi, dolor accusantium nesciunt sint laborum unde ipsam!
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Dignissimos adipisci aperiam cumque quas natus et obcaecati.
+                Corrupti architecto accusamus possimus laborum omnis reprehenderit
+                itaque nesciunt, ratione nisi fuga officiis error! Lorem ipsum
+                dolor sit amet consectetur adipisicing elit. Illo, eaque debitis
+                quasi natus alias eum corporis consectetur quis, ipsam sapiente
+                nemo, possimus earum velit blanditiis a sint voluptate eveniet
+                distinctio.
+            </p>
+
+
+            <!-- SERVICES -->
+            <div class="mywork grid grid-cols-1 sm:grid-cols-2
+                        xl:grid-cols-3 mt-10 gap-5">
+
+                <div class="card border-b border-b-blue-700
+                            bg-white p-4 rounded-lg">
                     <i class="fa-solid fa-file-code text-3xl text-blue-700"></i>
+
                     <div class="title mt-3">
                         <p class="text-xl">Frontend</p>
                         <p class="text-xl">Development</p>
                     </div>
                 </div>
 
-                <div class="card border-b border-b-red-700/50 bg-white p-3 rounded-lg">
+                <div class="card border-b border-b-red-700/50
+                            bg-white p-4 rounded-lg">
                     <i class="fa-solid fa-code text-3xl text-red-700/50"></i>
+
                     <div class="title mt-3 text-gray-500">
                         <p class="text-xl">Backend</p>
                         <p class="text-xl">Development</p>
                     </div>
                 </div>
 
-                <div class="card border-b border-b-yellow-500/50 bg-white p-3 rounded-lg">
+                <div class="card border-b border-b-yellow-500/50
+                            bg-white p-4 rounded-lg">
                     <i class="fa-solid fa-database text-3xl text-yellow-500/50"></i>
 
                     <div class="title mt-3 text-gray-500">
@@ -115,30 +196,51 @@
                     </div>
                 </div>
 
-                <div class="card border-b border-b-purple-700/50 bg-white p-3 rounded-lg">
+                <div class="card border-b border-b-purple-700/50
+                            bg-white p-4 rounded-lg">
                     <i class="fa-solid fa-file-code text-3xl text-purple-700/50"></i>
+
                     <div class="title mt-3 text-gray-500">
                         <p class="text-xl">API Integration</p>
                     </div>
                 </div>
+
             </div>
         </section>
 
-        <section class="mb-8 mt-50" id="portfolio">
-            <p class="font-semibold text-gray-400 mb-2 uppercase">My Speciality</p>
-            <h2 class="font-bold text-3xl mt-4 uppercase">My Skills</h2>
-            <p class="text-gray-700 mt-10">Dignissimos adipisci aperiam cumque quas natus
-                et obcaecati. Corrupti architecto accusamus possimus laborum omnis reprehenderit itaque nesciunt,
-                ratione nisi fuga officiis error! Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, eaque
-                debitis quasi natus alias eum corporis consectetur quis, ipsam sapiente nemo, possimus earum velit
-                blanditiis a sint voluptate eveniet distinctio.</p>
 
-            <div class="technologies grid grid-cols-2 mt-10 gap-5">
+        <!-- SKILLS -->
+        <section class="mb-8 mt-20 lg:mt-50" id="portfolio">
+
+            <p class="font-semibold text-gray-400 mb-2 uppercase">
+                My Speciality
+            </p>
+
+            <h2 class="font-bold text-2xl sm:text-3xl mt-4 uppercase">
+                My Skills
+            </h2>
+
+            <p class="text-gray-700 mt-6 sm:mt-10 leading-7">
+                Dignissimos adipisci aperiam cumque quas natus et obcaecati.
+                Corrupti architecto accusamus possimus laborum omnis reprehenderit
+                itaque nesciunt, ratione nisi fuga officiis error! Lorem ipsum
+                dolor sit amet consectetur adipisicing elit. Illo, eaque debitis
+                quasi natus alias eum corporis consectetur quis, ipsam sapiente
+                nemo, possimus earum velit blanditiis a sint voluptate eveniet
+                distinctio.
+            </p>
+
+
+            <div class="technologies grid grid-cols-1 sm:grid-cols-2
+                        mt-10 gap-6">
+
                 <div class="html">
                     <div class="font-semibold">Html 5</div>
                     <div class="speciality">
                         <input type="range" value="90"
-                            class="h-2 bg-blue-700 rounded-lg appearance-none pointer-events-none accent-blue-600 w-md">
+                               class="h-2 bg-blue-700 rounded-lg appearance-none
+                                      pointer-events-none accent-blue-600
+                                      w-full max-w-md">
                     </div>
                 </div>
 
@@ -146,7 +248,9 @@
                     <div class="font-semibold">Css 3</div>
                     <div class="speciality">
                         <input type="range" value="80"
-                            class="h-2 bg-orange-700 rounded-lg appearance-none pointer-events-none accent-orange-600 w-md">
+                               class="h-2 bg-orange-700 rounded-lg appearance-none
+                                      pointer-events-none accent-orange-600
+                                      w-full max-w-md">
                     </div>
                 </div>
 
@@ -154,7 +258,9 @@
                     <div class="font-semibold text-gray-500">Javascript</div>
                     <div class="speciality">
                         <input type="range" value="63"
-                            class="h-2 bg-red-700/50 rounded-lg appearance-none pointer-events-none accent-red-600/50 w-md">
+                               class="h-2 bg-red-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-red-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
@@ -162,134 +268,187 @@
                     <div class="font-semibold text-gray-500">React Js</div>
                     <div class="speciality">
                         <input type="range" value="66"
-                            class="h-2 bg-yellow-700/50 rounded-lg appearance-none pointer-events-none accent-yellow-600/50 w-md">
+                               class="h-2 bg-yellow-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-yellow-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-
-                <!-- Bootstrap -->
                 <div class="bootstrap">
                     <div class="font-semibold">Bootstrap</div>
                     <div class="speciality">
                         <input type="range" value="75"
-                            class="h-2 bg-purple-700 rounded-lg appearance-none pointer-events-none accent-purple-600 w-md">
+                               class="h-2 bg-purple-700 rounded-lg appearance-none
+                                      pointer-events-none accent-purple-600
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- Tailwind CSS -->
                 <div class="tailwind">
                     <div class="font-semibold">Tailwind CSS</div>
                     <div class="speciality">
                         <input type="range" value="67"
-                            class="h-2 bg-cyan-700 rounded-lg appearance-none pointer-events-none accent-cyan-600 w-md">
+                               class="h-2 bg-cyan-700 rounded-lg appearance-none
+                                      pointer-events-none accent-cyan-600
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- WordPress -->
                 <div class="wordpress">
                     <div class="font-semibold text-gray-500">WordPress</div>
                     <div class="speciality">
                         <input type="range" value="55"
-                            class="h-2 bg-blue-700/50 rounded-lg appearance-none pointer-events-none accent-blue-600/50 w-md">
+                               class="h-2 bg-blue-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-blue-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- Node.js -->
                 <div class="nodejs">
                     <div class="font-semibold text-gray-500">Node.js</div>
                     <div class="speciality">
                         <input type="range" value="53"
-                            class="h-2 bg-green-700/50 rounded-lg appearance-none pointer-events-none accent-green-600/50 w-md">
+                               class="h-2 bg-green-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-green-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- MERN Stack -->
                 <div class="mern">
                     <div class="font-semibold text-gray-500">MERN Stack</div>
                     <div class="speciality">
                         <input type="range" value="70"
-                            class="h-2 bg-emerald-700/50 rounded-lg appearance-none pointer-events-none accent-emerald-600/50 w-md">
+                               class="h-2 bg-emerald-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-emerald-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- Flutter -->
                 <div class="flutter">
                     <div class="font-semibold text-gray-500">Flutter</div>
                     <div class="speciality">
                         <input type="range" value="81"
-                            class="h-2 bg-sky-700/50 rounded-lg appearance-none pointer-events-none accent-sky-600/50 w-md">
+                               class="h-2 bg-sky-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-sky-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-                <!-- React Native -->
                 <div class="react-native">
                     <div class="font-semibold text-gray-500">React Native</div>
                     <div class="speciality">
                         <input type="range" value="58"
-                            class="h-2 bg-indigo-700/50 rounded-lg appearance-none pointer-events-none accent-indigo-600/50 w-md">
+                               class="h-2 bg-indigo-700/50 rounded-lg appearance-none
+                                      pointer-events-none accent-indigo-600/50
+                                      w-full max-w-md">
                     </div>
                 </div>
 
-
+            </div>
         </section>
 
-        <section class="mywork mt-50">
-            <p class="font-semibold text-gray-400 mb-2 uppercase">My Work</p>
-            <h2 class="font-bold text-3xl mt-4 uppercase">Recent Work</h2>
 
-            <div class="mywork grid grid-cols-3 mt-10 gap-5">
-                <a href="https://oummy100.github.io/agritechApp/" target="_blank"
-                    class="card shadow-lg bg-white p-3 rounded-lg relative group">
-                    <img src="src/assets/Screenshot 2026-12-10 at 11.20.03.png" alt="Agritech App"
-                        class="rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+        <!-- RECENT WORK -->
+        <section class="mywork mt-20 lg:mt-50">
 
-                    <div
-                        class="absolute inset-0 bg-green-700/90 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out flex items-center justify-center rounded-lg">
-                        <div>
-                        <p class="text-xl font-bolder">WORK 01</p>
-                        <p class="text-xl text-white font-bolder">Agritech App</p>
+            <p class="font-semibold text-gray-400 mb-2 uppercase">
+                My Work
+            </p>
+
+            <h2 class="font-bold text-2xl sm:text-3xl mt-4 uppercase">
+                Recent Work
+            </h2>
+
+            <div class="mywork grid grid-cols-1 sm:grid-cols-2
+                        xl:grid-cols-3 mt-10 gap-5">
+
+                <a href="https://oummy100.github.io/agritechApp/"
+                   target="_blank"
+                   class="card shadow-lg bg-white p-3 rounded-lg
+                          relative group overflow-hidden">
+
+                    <img src="src/assets/Screenshot 2026-12-10 at 11.20.03.png"
+                         alt="Agritech App"
+                         class="w-full h-52 sm:h-60 object-cover rounded-lg
+                                shadow-md transition-shadow duration-300">
+
+                    <div class="absolute inset-0 bg-green-700/90 opacity-0
+                                group-hover:opacity-100 transition-opacity
+                                duration-500 ease-in-out flex items-center
+                                justify-center rounded-lg">
+
+                        <div class="text-center text-white">
+                            <p class="text-xl font-bold">WORK 01</p>
+                            <p class="text-xl font-bold">Agritech App</p>
                         </div>
                     </div>
                 </a>
 
-                <a href="https://oummy100.github.io/herdtechapp/" target="_blank"
-                    class="card shadow-lg bg-white p-3 rounded-lg relative group">
-                    <img src="src/assets/Screenshot 2026-12-10 at 11.18.17.png" alt="Agritech App"
-                        class="rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
 
-                    <div
-                        class="absolute inset-0 bg-gray-700/90 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out flex items-center justify-center rounded-lg">
-                        <div>
-                        <p class="text-xl font-bolder">WORK 02</p>
-                        <p class="text-xl text-white font-bolder">Herdtech App</p>
+                <a href="https://oummy100.github.io/herdtechapp/"
+                   target="_blank"
+                   class="card shadow-lg bg-white p-3 rounded-lg
+                          relative group overflow-hidden">
+
+                    <img src="src/assets/Screenshot 2026-12-10 at 11.18.17.png"
+                         alt="Herdtech App"
+                         class="w-full h-52 sm:h-60 object-cover rounded-lg
+                                shadow-md transition-shadow duration-300">
+
+                    <div class="absolute inset-0 bg-gray-700/90 opacity-0
+                                group-hover:opacity-100 transition-opacity
+                                duration-500 ease-in-out flex items-center
+                                justify-center rounded-lg">
+
+                        <div class="text-center text-white">
+                            <p class="text-xl font-bold">WORK 02</p>
+                            <p class="text-xl font-bold">Herdtech App</p>
                         </div>
                     </div>
                 </a>
 
-                <a href="https://oummy100.github.io/facturation-app/" target="_blank"
-                    class="card shadow-lg bg-white p-3 rounded-lg relative group">
-                    <img src="src/assets/Screenshot 2026-12-10 at 11.16.57.png" alt="Agritech App"
-                        class="rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
 
-                    <div
-                        class="absolute inset-0 bg-blue-900/90 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out flex items-center justify-center rounded-lg">
-                        <div>
-                        <p class="text-xl font-bolder">WORK 03</p>
-                        <p class="text-xl text-white font-bolder">Facturation App</p>
+                <a href="https://oummy100.github.io/facturation-app/"
+                   target="_blank"
+                   class="card shadow-lg bg-white p-3 rounded-lg
+                          relative group overflow-hidden">
+
+                    <img src="src/assets/Screenshot 2026-12-10 at 11.16.57.png"
+                         alt="Facturation App"
+                         class="w-full h-52 sm:h-60 object-cover rounded-lg
+                                shadow-md transition-shadow duration-300">
+
+                    <div class="absolute inset-0 bg-blue-900/90 opacity-0
+                                group-hover:opacity-100 transition-opacity
+                                duration-500 ease-in-out flex items-center
+                                justify-center rounded-lg">
+
+                        <div class="text-center text-white">
+                            <p class="text-xl font-bold">WORK 03</p>
+                            <p class="text-xl font-bold">Facturation App</p>
                         </div>
                     </div>
                 </a>
 
-                <a href="https://oummy100.github.io/pharma-shop/" target="_blank"
-                    class="card shadow-lg bg-white p-3 rounded-lg relative group">
-                    <img src="src/assets/Screenshot 2026-12-10 at 11.15.56.png" alt="Agritech App"
-                        class="rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
 
-                    <div
-                        class="absolute inset-0 bg-cyan-600/90 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out flex items-center justify-center rounded-lg">
-                        <div>
-                        <p class="text-xl font-bolder">WORK 04</p>
-                        <p class="text-xl text-white font-bolder">Agritech App</p>
+                <a href="https://oummy100.github.io/pharma-shop/"
+                   target="_blank"
+                   class="card shadow-lg bg-white p-3 rounded-lg
+                          relative group overflow-hidden">
+
+                    <img src="src/assets/Screenshot 2026-12-10 at 11.15.56.png"
+                         alt="Pharma Shop"
+                         class="w-full h-52 sm:h-60 object-cover rounded-lg
+                                shadow-md transition-shadow duration-300">
+
+                    <div class="absolute inset-0 bg-cyan-600/90 opacity-0
+                                group-hover:opacity-100 transition-opacity
+                                duration-500 ease-in-out flex items-center
+                                justify-center rounded-lg">
+
+                        <div class="text-center text-white">
+                            <p class="text-xl font-bold">WORK 04</p>
+                            <p class="text-xl font-bold">Pharma Shop</p>
                         </div>
                     </div>
                 </a>
@@ -297,29 +456,51 @@
             </div>
         </section>
 
-         <section class="mywork mt-50">
-            <p class="font-semibold text-gray-400 mb-2 uppercase">Get In Touch</p>
-            <h2 class="font-bold text-3xl mt-4 uppercase">Contact</h2>
+
+        <!-- CONTACT -->
+        <section class="mywork mt-20 lg:mt-50 mb-10" id="contact">
+
+            <p class="font-semibold text-gray-400 mb-2 uppercase">
+                Get In Touch
+            </p>
+
+            <h2 class="font-bold text-2xl sm:text-3xl mt-4 uppercase">
+                Contact
+            </h2>
 
             <div class="flex flex-col mt-10 gap-5">
-                <div class="flex items-center gap-5 text-gray-700">
-                    <div class="bg-gray-200 w-20 h-20 flex justify-center items-center">
-                        <i class="fa-solid fa-envelope text-3xl "></i>
+
+                <div class="flex items-center gap-4 sm:gap-5
+                            text-gray-700 min-w-0">
+
+                    <div class="bg-gray-200 w-16 h-16 sm:w-20 sm:h-20
+                                shrink-0 flex justify-center items-center">
+                        <i class="fa-solid fa-envelope text-2xl sm:text-3xl"></i>
                     </div>
 
-                    <p class="text-lg">mamoudousouleyh98@gmail.com</p>
+                    <p class="text-sm sm:text-lg break-all sm:break-normal">
+                        mamoudousouleyh98@gmail.com
+                    </p>
                 </div>
 
-                <div class="flex items-center gap-5 text-gray-700">
-                    <div class="bg-gray-200 w-20 h-20 flex justify-center items-center">
-                        <i class="fa-solid fa-phone text-3xl"></i>
+
+                <div class="flex items-center gap-4 sm:gap-5 text-gray-700">
+
+                    <div class="bg-gray-200 w-16 h-16 sm:w-20 sm:h-20
+                                shrink-0 flex justify-center items-center">
+                        <i class="fa-solid fa-phone text-2xl sm:text-3xl"></i>
                     </div>
 
-                    <p class="text-lg">+227 89 87 48 56</p>
+                    <p class="text-base sm:text-lg">
+                        +227 89 87 48 56
+                    </p>
                 </div>
+
             </div>
-         </section>
+        </section>
+
     </main>
 </body>
+
 
 </html>
